@@ -1,0 +1,83 @@
+index
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> <!-- VIDEO BACKGROUND --> <video autoplay muted loop id="bgVideo">
+        <source src="love-background.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div> <!-- LOGIN -->
+    <div id="login" class="center">
+        <h1>Joyeuse Saint-Valentin ❤️</h1> <input type="password" id="password" placeholder="Notre date secrète">
+        <button onclick="checkPassword()">Entrer</button>
+    </div> <!-- CONTENU PRINCIPAL -->
+    <div id="content" class="hidden"> <!-- ENVELOPPE -->
+        <div class="envelope-container">
+            <div class="envelope" onclick="openEnvelope()">
+                <div class="flap"></div>
+                <div class="letter">
+                    <p id="typingText"></p>
+                </div>
+            </div>
+        </div> <!-- BAGUE -->
+        <div class="ring-container">
+            <div class="ring"></div>
+        </div> <!-- ZONE HISTOIRE & PHOTOS -->
+        <div class="story-container section" id="story">
+            <div class="story-pair"> <img src="photo2.jpg" alt="Chéri" class="story-photo left"> <img src="photo3.jpg"
+                    alt="Moi" class="story-photo right"> </div>
+            <p class="story-text">Depuis notre première rencontre sur Facebook, nos rêves se dessinent ensemble.
+                Voyager, construire, s’aimer 💕</p>
+        </div> <!-- CHAT ROMANTIQUE -->
+        <div class="chat-container section" id="chat">
+            <div class="chat-header"> <img src="photo1.jpg" alt="Photo" class="chat-photo">
+                <div class="loading-circle"></div>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="ai-message">Bonjour mon amour 💖 Écris-moi quelque chose pour que je te réponde ✨</div>
+            </div>
+            <div class="chat-input"> <input type="text" id="loveInput" placeholder="Écris ton message ici..."> <button
+                    onclick="sendMessage()">Envoyer</button> </div>
+
+<!-- ====================== NOTRE HISTOIRE FACEBOOK ====================== -->
+<div class="facebook-story section" id="facebookStory">
+    <h2>Notre Histoire sur Facebook 💌</h2>
+    
+    <div class="fb-photos">
+        <img src="fb1.jpg" alt="Premier message" class="fb-photo">
+        <img src="fb2.jpg" alt="Discussion Facebook" class="fb-photo">
+        <img src="fb3.jpg" alt="Nos échanges" class="fb-photo">
+    </div>
+    
+    <p class="fb-text">
+        Tout a commencé sur Facebook… Un simple message qui allait changer nos vies. Depuis ce jour, chaque mot, chaque sourire, chaque moment partagé, a construit notre amour. Et aujourd’hui, malgré la distance, notre cœur reste uni et rempli d’espoir.
+    </p>
+</div>
+
+<!-- ====================== MESSAGE D'AMOUR ====================== -->
+<div class="love-message section" id="loveMessage">
+    <h2>Mon message pour toi ❤️</h2>
+    <p>
+        Mon amour… ❤️<br>
+        Même si on est loin l’un de l’autre, je voulais que tu saches à quel point tu occupes toutes mes pensées. Chaque jour, je me rends compte que je t’aime encore plus que la veille… et je ne sais pas si je pourrai jamais te dire assez combien tu comptes pour moi.<br><br>
+        Parfois, la distance me pèse, et je me surprends à imaginer être près de toi, te serrer dans mes bras, sentir ta chaleur, entendre ton rire… Et même si ce n’est pas possible pour l’instant, sache que chaque petit message, chaque appel, chaque moment où je pense à toi me rapproche de toi plus que jamais.<br><br>
+        Je t’aime dans les rires, dans les silences, dans les souvenirs que nous partageons et ceux que nous allons créer. Même si des kilomètres nous séparent, mon cœur est toujours là, avec toi. 💌<br><br>
+        Je veux que tu saches que je serai toujours là pour toi, que je crois en nous, et que rien ne pourra jamais diminuer l’amour que j’ai pour toi. Tu es mon refuge, ma joie, et mon plus beau rêve.<br><br>
+        Alors aujourd’hui, je voulais juste te dire… je t’aime, je t’aime tellement… et je continuerai de t’aimer, peu importe la distance, peu importe les obstacles, peu importe le temps.<br><br>
+        Reste fort, mon amour, et n’oublie jamais… que même à des kilomètres, je suis là, avec toi, dans chaque battement de mon cœur ❤️
+    </p>
+</div>
+
+
+        </div>
+    </div> <audio id="bgMusic" src="romantic.mp3"></audio> <audio id="voiceMessage" src="message.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
